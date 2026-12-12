@@ -1,0 +1,663 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Twins Construction | Flooring, siding and painting in Vancouver, WA</title>
+<meta name="description" content="Frank Guzman's Twins Construction: plank floors, siding and painting in Vancouver, WA. Call or ask for a quote.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#17191C">
+<meta property="og:title" content="Twins Construction | Flooring, siding and painting in Vancouver, WA">
+<meta property="og:description" content="Plank floors, siding and paint, from Frank Guzman.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://josiahseal.github.io/twins-construction/">
+<meta property="og:image" content="https://josiahseal.github.io/twins-construction/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<link rel="icon" href="img/mark.svg" type="image/svg+xml">
+<script>(function(d,w){var c=d.classList;c.add('js');c.add(w.innerWidth>=900&&w.matchMedia('(hover:hover) and (pointer:fine)').matches?'fine':'lite');w.addEventListener('DOMContentLoaded',function(){if(!w.__engine)c.remove('js')})})(document.documentElement,window)</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@700;900&family=Red+Hat+Text:wght@400;500&display=swap">
+<link rel="preload" as="image" href="img/hero-sm.webp" media="(max-width:899px)" fetchpriority="high">
+<link rel="preload" as="image" href="img/hero.webp" media="(min-width:900px)" fetchpriority="high">
+<style>
+:root{
+  --ink:#17191C; --ink-2:#4A4D52; --cream:#F3EEE4; --cream-2:#B9B3A8; --raise:#22252A; --paper:#FBF8F2;
+  --accent:#7FA8F5; --accent-deep:#2C5BBF; --on-accent:#17191C;
+  --line:rgba(243,238,228,.16); --line-c:rgba(23,25,28,.16); --hold:#2A2D31; --veil:rgba(10,11,12,.72);
+  --ground:var(--ink); --fg:var(--cream); --fg-2:var(--cream-2); --mark:var(--accent); --rule:var(--line);
+  --disp:"Red Hat Display",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  --body:"Red Hat Text",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  --ease:cubic-bezier(.2,.8,.2,1);
+  --gut:clamp(1.125rem,4.5vw,3rem); --bleed:clamp(3.5rem,10vw,7.5rem);
+  --dock:0px;
+}
+*,*::before,*::after{box-sizing:border-box}
+[hidden]{display:none!important}
+html{-webkit-text-size-adjust:100%;scroll-padding-top:4.5rem;background:var(--ink)}
+body{margin:0;background:var(--ground);color:var(--fg);font:400 1.0625rem/1.55 var(--body);
+  -webkit-font-smoothing:antialiased;padding-bottom:var(--dock);overflow-x:clip}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+h1,h2,h3,p{margin:0}
+h1,h2,h3{font-family:var(--disp);font-weight:900;line-height:1;letter-spacing:-.012em;text-wrap:balance}
+h1{font-size:clamp(2.3rem,10.6vw,5.4rem)}
+h2{font-size:clamp(2.1rem,8.6vw,4.25rem)}
+::selection{background:var(--accent);color:var(--ink)}
+.wrap{width:min(100% - 2*var(--gut),74rem);margin-inline:auto}
+section{padding-block:var(--bleed)}
+.lede{color:var(--fg-2);max-width:36ch;font-size:clamp(1.0625rem,1.6vw,1.25rem)}
+
+.c{--ground:var(--cream);--fg:var(--ink);--fg-2:var(--ink-2);--mark:var(--accent-deep);--rule:var(--line-c);--hold:#E2DCD0;
+  background:var(--ground);color:var(--fg)}
+
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.5rem;min-height:3rem;padding:.75rem 1.25rem;
+  border-radius:.25rem;border:1px solid var(--rule);background:transparent;color:var(--fg);
+  font:500 1rem/1 var(--body);text-decoration:none;cursor:pointer;touch-action:manipulation;
+  transition:transform .18s var(--ease)}
+.btn--go{background:var(--accent);border-color:var(--accent);color:var(--on-accent)}
+.btn:active{transform:scale(.97)}
+.fine .btn:hover{transform:translate(0,-2px)}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+.c :focus-visible{outline-color:var(--accent-deep)}
+
+.top{position:fixed;inset:0 0 auto 0;z-index:30;display:flex;align-items:center;justify-content:space-between;
+  gap:1rem;padding:.5rem var(--gut);background:var(--ink);color:var(--cream);border-bottom:1px solid var(--line)}
+.top__name{display:inline-flex;align-items:center;gap:.6rem;min-height:2.75rem;text-decoration:none;font:900 1rem/1 var(--disp);letter-spacing:.01em}
+.top__name img{width:2.5rem;height:auto}
+.top__name span{display:none}
+@media (min-width:420px){.top__name span{display:inline}}
+.top__nav{display:flex;gap:.5rem;align-items:center}
+.top__nav .btn{min-height:2.75rem;padding:.5rem .9rem;color:var(--cream);border-color:var(--line)}
+.top__nav .btn--go{color:var(--ink)}
+.lite .top__quote{display:none}
+
+.hero{padding:0;min-height:calc(100svh - var(--dock));display:grid;grid-template-rows:auto 1fr}
+.hero__in{padding:4.6rem var(--gut) 1.25rem}
+.hero__logo{width:min(80%,30rem);height:auto;margin:.2rem 0 .7rem -1.5%}
+.hero h1 span{display:block}
+.hero h1 span:nth-child(2){padding-left:.5em}
+.hero h1 span:nth-child(3){padding-left:1em}
+.hero .lede{margin-top:.85rem}
+.hero__cta{display:flex;flex-wrap:wrap;gap:.75rem;margin-top:1.5rem}
+.lite .hero .hero__cta{display:none}
+.hero__pic{display:block;position:relative;min-height:36svh;background:var(--hold);overflow:hidden}
+.hero__pic img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.hero__tag{position:absolute;left:var(--gut);top:.85rem;z-index:1;background:var(--ink);color:var(--cream);
+  padding:.35rem .6rem;font:500 1rem/1.2 var(--body)}
+@media (min-width:900px){
+  .hero{grid-template-rows:none;grid-template-columns:1.05fr .95fr}
+  .hero__in{align-self:center;padding-block:7rem 4rem}
+  .hero h1{font-size:clamp(2.75rem,5vw,5rem)}
+}
+@media (prefers-reduced-motion:no-preference){
+  html.ready{scroll-behavior:smooth}
+  .js .hero__logo{animation:rise .9s var(--ease) both}
+  .js .hero h1 span{animation:rise .9s var(--ease) both}
+  .js .hero h1 span:nth-child(1){animation-delay:.08s}
+  .js .hero h1 span:nth-child(2){animation-delay:.16s}
+  .js .hero h1 span:nth-child(3){animation-delay:.24s}
+  .js .hero .lede{animation:rise .9s var(--ease) .32s both}
+}
+@keyframes rise{from{opacity:0;transform:translate(0,24px)}to{opacity:1;transform:none}}
+
+.js .rv{opacity:0;transform:translate(0,22px)}
+.js .rv.in{opacity:1;transform:none;transition:opacity .6s var(--ease),transform .8s var(--ease);transition-delay:calc(var(--i,0)*70ms)}
+@media (prefers-reduced-motion:reduce){.js .rv{opacity:1;transform:none;transition:none}}
+
+.chalk{display:block;width:100%;height:12px;overflow:visible;margin-bottom:clamp(1.5rem,5vw,2.5rem)}
+.chalk path{fill:none;stroke:var(--mark);stroke-width:2;stroke-linecap:round;vector-effect:non-scaling-stroke}
+.chalk circle{fill:var(--mark)}
+.js .chalk path{transform:scaleX(0);transform-origin:0 50%;transform-box:fill-box}
+.js .chalk.in path{transform:none;transition:transform .5s var(--ease)}
+.js .chalk.in{animation:snap .55s var(--ease) .45s both}
+@keyframes snap{0%{transform:none}30%{transform:translate(0,-3px)}55%{transform:translate(0,2px)}78%{transform:translate(0,-1px)}100%{transform:none}}
+@media (prefers-reduced-motion:reduce){.js .chalk path{stroke-dashoffset:0}.js .chalk.in{animation:none}}
+
+.sig{padding:0}
+.sig__stage{display:grid;gap:1.75rem;justify-items:center;padding:var(--bleed) var(--gut)}
+.sig__head{width:min(100%,34rem)}
+.sig__head p{color:var(--fg-2);margin-top:.5rem}
+.sig__art{width:min(100%,30rem);position:relative}
+.room{position:relative;aspect-ratio:4/5;background:var(--hold);overflow:hidden;container-type:inline-size;
+  outline:1px solid var(--line);outline-offset:6px}
+.room img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.room__base{display:none}
+.planks{display:none}
+.sig__caps{display:grid;gap:1.1rem;width:min(100%,30rem)}
+.sig__cap h3{font-size:clamp(1.5rem,6vw,2.25rem)}
+.sig__cap p{color:var(--fg-2);margin-top:.3rem}
+@supports (container-type:inline-size){
+  .js .room__done{display:none}
+  .js .room__base{display:block}
+  .js .planks{display:block;position:absolute;inset:0}
+  .pl{position:absolute;left:calc(var(--x)*1%);top:calc(var(--y)*1%);width:calc(var(--w)*1% + .5px);height:calc(var(--h)*1% + .5px);
+    background:var(--img) no-repeat;background-size:100cqw 125cqw;
+    background-position:calc(var(--x)*-1cqw) calc(var(--y)*-1.25cqw)}
+}
+@media (prefers-reduced-motion:no-preference){
+  .js .sig{height:calc(100svh + var(--n,3)*58svh)}
+  .js .sig__stage{position:sticky;top:0;height:100svh;overflow:hidden;grid-template-rows:auto 1fr auto;align-items:center;gap:.9rem;
+    padding:4.5rem var(--gut) calc(1rem + var(--dock))}
+  .js .sig__head{text-align:left}
+  .js .sig__head p{display:none}
+  .js .sig__art{width:min(100%,30rem,calc((100svh - 15rem - var(--dock))*4/5))}
+  .js .sig__caps{display:block;position:relative;min-height:5.6rem}
+  .js .sig__cap{position:absolute;inset:0;opacity:var(--t,0);transform:translate(0,calc((1 - var(--t,0))*12px))}
+  .js .pl{opacity:var(--t,0);transform:translate(calc((1 - var(--t,0))*26px),0)}
+  .lite .sig .on{--t:1}
+  .lite .sig__cap.on{transition:opacity .45s,transform .7s var(--ease)}
+  .lite .pl.on{transition:opacity .38s var(--d,0ms),transform .6s var(--ease) var(--d,0ms)}
+  .js .pl.pl--top{transform:none}
+  .lite .pl--top.on{transition:opacity .7s var(--d,0ms)}
+}
+@media (prefers-reduced-motion:no-preference) and (min-width:900px){
+  .js .sig__stage{grid-template-columns:minmax(0,26rem) auto;grid-template-rows:1fr auto auto 1fr;justify-content:center;
+    column-gap:clamp(2.5rem,6vw,6rem);row-gap:1.25rem;padding:5rem var(--gut) 3rem}
+  .js .sig__head{grid-area:2/1;align-self:end;width:100%}
+  .js .sig__head p{display:block}
+  .js .sig__caps{grid-area:3/1;align-self:start;width:100%}
+  .js .sig__art{grid-area:1/2/5/3;width:min(34rem,calc((100svh - 8rem)*4/5))}
+}
+@media (prefers-reduced-motion:reduce){ .js .room__done{display:block} .js .room__base,.js .planks{display:none} }
+
+.trade{padding-block:clamp(2.25rem,7vw,4rem);border-top:1px solid var(--rule)}
+.trade:first-of-type{border-top:0;padding-top:0}
+.trade__go{display:flex;justify-content:space-between;align-items:center;gap:1rem;min-height:3.5rem;text-decoration:none;position:relative}
+.trade__go h3{font-size:clamp(2.75rem,15vw,5rem);letter-spacing:-.025em}
+.trade__go::after{content:"→";font:500 1.5rem/1 var(--body);color:var(--mark);transition:transform .25s var(--ease)}
+.trade__go::before{content:"";position:absolute;left:0;right:0;bottom:-.35rem;height:3px;background:var(--mark);
+  transform:scaleX(0);transform-origin:0 50%;transition:transform .45s var(--ease)}
+.fine .trade__go:hover::before,.trade__go:active::before{transform:scaleX(1)}
+.fine .trade__go:hover::after{transform:translate(6px,0)}
+.trade p{color:var(--fg-2);margin-top:.6rem;max-width:40ch}
+.tex{display:block;width:100%;height:3.25rem;object-fit:cover;margin-top:1rem}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:.6rem;margin-top:1.1rem}
+.pair figure{margin:0}
+.pair img{width:100%;aspect-ratio:4/5;object-fit:cover;background:var(--hold)}
+.pair figcaption{font:500 1rem/1.3 var(--body);margin-top:.45rem}
+.pair figcaption::before{content:"+ ";color:var(--mark)}
+@media (min-width:900px){
+  .trades{display:grid;grid-template-columns:repeat(3,1fr);gap:2.5rem}
+  .trade{border-top:0;padding-top:0}
+  .trade__go h3{font-size:clamp(2.25rem,3.6vw,3.25rem)}
+}
+
+.board{display:grid;grid-template-columns:1fr 1fr;gap:.75rem;margin-top:1.75rem}
+.board figure{margin:0;background:var(--paper);padding:.45rem .45rem .6rem;color:var(--ink)}
+.board figure:nth-child(3n+1){grid-column:span 2}
+.board figure:nth-child(3n+1) img{aspect-ratio:5/4}
+.board img{width:100%;aspect-ratio:4/5;object-fit:cover;background:#E2DCD0}
+.board figcaption{font:500 1rem/1.3 var(--body);margin-top:.45rem}
+@media (min-width:900px){.board{grid-template-columns:repeat(4,1fr)}.board figure:nth-child(3n+1){grid-column:span 2}.board figure:nth-child(3n+1) img{aspect-ratio:8/5}}
+
+.where{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:1.4rem}
+.chip{display:inline-flex;align-items:center;min-height:2.75rem;padding:.5rem 1rem;border:1px solid var(--rule);font:500 1.0625rem/1 var(--body)}
+.spot{border:1.5px dashed var(--rule);color:var(--fg-2)}
+.reviews{margin-top:2.25rem;padding:1.4rem 1.25rem}
+.reviews h3{font-size:clamp(1.5rem,6vw,2rem);color:var(--fg)}
+.reviews p{margin-top:.5rem}
+
+.faq{margin-top:1.75rem;border-top:1px solid var(--rule)}
+.faq details{border-bottom:1px solid var(--rule)}
+.faq summary{cursor:pointer;list-style:none;min-height:3.5rem;padding:1rem 0;display:flex;justify-content:space-between;gap:1rem;align-items:center;font-weight:500}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";color:var(--mark);font-size:1.5rem;line-height:1}
+.faq details[open] summary::after{content:"–"}
+.faq p{color:var(--fg-2);padding:0 0 1.1rem;max-width:56ch}
+
+.close h2{max-width:14ch}
+.close .hero__cta{margin-top:1.5rem}
+.close__num{display:inline-flex;align-items:center;min-height:3rem;margin-top:1.25rem;font:900 clamp(2rem,9vw,3.5rem)/1 var(--disp);text-decoration:none;letter-spacing:-.01em}
+footer{padding:2.5rem 0 2.75rem;color:var(--fg-2);border-top:1px solid var(--line)}
+footer img{width:min(70%,16rem);height:auto;margin-bottom:1rem}
+footer a{display:inline-flex;align-items:center;min-height:2.75rem}
+.foot__facts{margin-top:.6rem;font-size:.9375rem;color:var(--cream-2)}
+
+.bar{position:fixed;inset:0 0 auto 0;height:3px;z-index:40;background:var(--accent);transform-origin:0 50%;transform:scaleX(0);pointer-events:none}
+@media (prefers-reduced-motion:reduce){.bar{display:none}}
+
+.dock{display:none}
+.lite{--dock:calc(4rem + env(safe-area-inset-bottom,0px))}
+.lite .dock{position:fixed;inset:auto 0 0 0;z-index:35;display:grid;grid-auto-flow:column;grid-auto-columns:1fr;gap:.5rem;
+  padding:.5rem .625rem calc(.5rem + env(safe-area-inset-bottom,0px));background:var(--ink);border-top:1px solid var(--line)}
+.dock .btn{min-height:3rem;padding:.5rem .25rem;color:var(--cream);border-color:var(--line)}
+.dock .btn--go{color:var(--ink)}
+
+.chat{border:0;padding:0;color:var(--cream);background:var(--ink);width:100%;max-width:none;margin:0;
+  height:var(--vvh,100dvh);max-height:none;position:fixed;inset:var(--vvt,0px) 0 auto 0}
+.chat::backdrop{background:var(--veil)}
+.chat[open]{display:grid;grid-template-rows:auto 1fr auto}
+.fine .chat{inset:0;margin:auto;width:27rem;height:min(40rem,calc(100dvh - 4rem));border-radius:.5rem;border:1px solid var(--line)}
+.chat__top{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.5rem .5rem .5rem 1rem;border-bottom:1px solid var(--line)}
+.chat__top b{display:flex;align-items:center;gap:.6rem;font:900 1.25rem/1.1 var(--disp)}
+.chat__top b img{width:2.25rem;height:auto}
+.chat__x{background:none;border:0;padding:0;color:inherit;width:2.75rem;height:2.75rem;display:grid;place-items:center;cursor:pointer;font:400 1.75rem/1 var(--body)}
+.chat__log{overflow-y:auto;overscroll-behavior:contain;padding:1rem;display:flex;flex-direction:column;gap:.5rem}
+.msg{max-width:86%;padding:.65rem .85rem;border-radius:.75rem;line-height:1.4;white-space:pre-line;animation:pop .28s var(--ease) both}
+.msg--bot{background:var(--raise);align-self:flex-start;border-bottom-left-radius:.2rem}
+.msg--me{background:var(--accent);color:var(--on-accent);align-self:flex-end;border-bottom-right-radius:.2rem}
+@keyframes pop{from{opacity:0;transform:translate(0,8px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){.msg{animation:none}}
+.chips,.acts{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:.25rem}
+.chips .btn{min-height:2.75rem;padding:.5rem .9rem;border-radius:99px;font-weight:400;background:var(--raise);color:var(--cream);border-color:var(--line)}
+.acts .btn{color:var(--cream);border-color:var(--line)}
+.acts .btn--go{color:var(--ink)}
+.chat__foot{padding:.625rem .75rem calc(.625rem + env(safe-area-inset-bottom,0px));border-top:1px solid var(--line);display:grid;gap:.5rem}
+.chat__form{display:grid;grid-template-columns:1fr auto;gap:.5rem}
+.chat__form input{min-height:3rem;padding:.5rem .9rem;border-radius:.25rem;border:1px solid var(--line);background:var(--raise);color:var(--cream);font:400 1rem/1.2 var(--body);width:100%;min-width:0}
+.chat__foot .btn{color:var(--cream);border-color:var(--line)}
+.chat__foot .btn--go{color:var(--ink)}
+.chat__note{color:var(--cream-2);font-size:.875rem;text-align:center}
+.hp{position:absolute;left:-200vw;width:1px;height:1px;opacity:0}
+</style>
+</head>
+<body>
+<div class="bar" aria-hidden="true"></div>
+
+<header class="top">
+  <a class="top__name" href="#top"><img src="img/mark.svg" alt="" width="40" height="31"><span>Twins Construction</span></a>
+  <nav class="top__nav" aria-label="Contact">
+    <a class="btn" href="#contact">[Phone number]</a>
+    <a class="btn btn--go top__quote" href="#contact" data-quote>Free quote</a>
+  </nav>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="hero__in">
+      <img class="hero__logo" src="img/logo-cream.svg" alt="Twins Construction" width="480" height="163">
+      <h1><span>Floors laid.</span><span>Siding hung.</span><span>Walls painted.</span></h1>
+      <p class="lede">Frank Guzman, Vancouver, WA. Flooring first, plus siding and paint.</p>
+      <div class="hero__cta">
+        <a class="btn btn--go" href="#contact" data-quote>Free quote</a>
+        <a class="btn" href="#contact">Call [Phone number]</a>
+      </div>
+    </div>
+    <picture class="hero__pic">
+      <source media="(max-width:899px)" srcset="img/hero-sm.webp" width="720" height="640">
+      <img src="img/hero.webp" alt="Kitchen with a wood-look plank floor Frank laid" width="1200" height="1350" fetchpriority="high" decoding="async">
+      <span class="hero__tag">A kitchen floor Frank laid</span>
+    </picture>
+  </section>
+
+  <section class="sig" id="how" style="--n:3" aria-label="One room, three photos">
+    <div class="sig__stage">
+      <div class="sig__head">
+        <h2>Course by course</h2>
+        <p>One great room, in three of Frank's photos.</p>
+      </div>
+      <div class="sig__art">
+        <div class="room">
+          <img class="room__done" src="img/room-3.webp" alt="The finished great room, grey plank floor" width="720" height="900" loading="lazy" decoding="async">
+          <img class="room__base" src="img/room-1.webp" alt="" width="720" height="900" loading="lazy" decoding="async">
+<div class="planks planks--2" aria-hidden="true" style="--img:url(img/room-2.webp)"><i class="pl" data-beat="2.000" style="--x:0;--y:93.75;--w:22;--h:6.25"></i><i class="pl" data-beat="2.028" style="--x:22;--y:93.75;--w:46;--h:6.25"></i><i class="pl" data-beat="2.056" style="--x:68;--y:93.75;--w:32;--h:6.25"></i><i class="pl pl--top" data-beat="2.080" style="--x:0;--y:0;--w:100;--h:56.25"></i><i class="pl" data-beat="2.084" style="--x:0;--y:87.5;--w:40;--h:6.25"></i><i class="pl" data-beat="2.112" style="--x:40;--y:87.5;--w:60;--h:6.25"></i><i class="pl" data-beat="2.140" style="--x:0;--y:81.25;--w:12;--h:6.25"></i><i class="pl" data-beat="2.168" style="--x:12;--y:81.25;--w:44;--h:6.25"></i><i class="pl" data-beat="2.196" style="--x:56;--y:81.25;--w:44;--h:6.25"></i><i class="pl" data-beat="2.224" style="--x:0;--y:75;--w:30;--h:6.25"></i><i class="pl" data-beat="2.252" style="--x:30;--y:75;--w:52;--h:6.25"></i><i class="pl" data-beat="2.280" style="--x:82;--y:75;--w:18;--h:6.25"></i><i class="pl" data-beat="2.308" style="--x:0;--y:68.75;--w:58;--h:6.25"></i><i class="pl" data-beat="2.336" style="--x:58;--y:68.75;--w:42;--h:6.25"></i><i class="pl" data-beat="2.364" style="--x:0;--y:62.5;--w:18;--h:6.25"></i><i class="pl" data-beat="2.392" style="--x:18;--y:62.5;--w:48;--h:6.25"></i><i class="pl" data-beat="2.420" style="--x:66;--y:62.5;--w:34;--h:6.25"></i><i class="pl" data-beat="2.448" style="--x:0;--y:56.25;--w:36;--h:6.25"></i><i class="pl" data-beat="2.476" style="--x:36;--y:56.25;--w:64;--h:6.25"></i></div>
+<div class="planks planks--3" aria-hidden="true" style="--img:url(img/room-3.webp)"><i class="pl" data-beat="3.000" style="--x:0;--y:93.75;--w:22;--h:6.25"></i><i class="pl" data-beat="3.028" style="--x:22;--y:93.75;--w:46;--h:6.25"></i><i class="pl" data-beat="3.056" style="--x:68;--y:93.75;--w:32;--h:6.25"></i><i class="pl pl--top" data-beat="3.080" style="--x:0;--y:0;--w:100;--h:56.25"></i><i class="pl" data-beat="3.084" style="--x:0;--y:87.5;--w:40;--h:6.25"></i><i class="pl" data-beat="3.112" style="--x:40;--y:87.5;--w:60;--h:6.25"></i><i class="pl" data-beat="3.140" style="--x:0;--y:81.25;--w:12;--h:6.25"></i><i class="pl" data-beat="3.168" style="--x:12;--y:81.25;--w:44;--h:6.25"></i><i class="pl" data-beat="3.196" style="--x:56;--y:81.25;--w:44;--h:6.25"></i><i class="pl" data-beat="3.224" style="--x:0;--y:75;--w:30;--h:6.25"></i><i class="pl" data-beat="3.252" style="--x:30;--y:75;--w:52;--h:6.25"></i><i class="pl" data-beat="3.280" style="--x:82;--y:75;--w:18;--h:6.25"></i><i class="pl" data-beat="3.308" style="--x:0;--y:68.75;--w:58;--h:6.25"></i><i class="pl" data-beat="3.336" style="--x:58;--y:68.75;--w:42;--h:6.25"></i><i class="pl" data-beat="3.364" style="--x:0;--y:62.5;--w:18;--h:6.25"></i><i class="pl" data-beat="3.392" style="--x:18;--y:62.5;--w:48;--h:6.25"></i><i class="pl" data-beat="3.420" style="--x:66;--y:62.5;--w:34;--h:6.25"></i><i class="pl" data-beat="3.448" style="--x:0;--y:56.25;--w:36;--h:6.25"></i><i class="pl" data-beat="3.476" style="--x:36;--y:56.25;--w:64;--h:6.25"></i></div>
+        </div>
+      </div>
+      <div class="sig__caps">
+        <div class="sig__cap"><h3>Bare subfloor</h3><p>Where the job starts: the subfloor.</p></div>
+        <div class="sig__cap"><h3>Seams staggered</h3><p>Row after row, no two joints lined up.</p></div>
+        <div class="sig__cap"><h3>Same room, done</h3><p>Wall to wall, floor down.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="c" id="work">
+    <div class="wrap">
+      <svg class="chalk rv" viewBox="0 0 400 12" preserveAspectRatio="none" aria-hidden="true"><circle cx="2" cy="6" r="3"/><path pathLength="1" d="M2 6H398"/><circle cx="398" cy="6" r="3"/></svg>
+      <div class="trades">
+        <div class="trade">
+          <a class="trade__go rv" href="#contact" data-quote="Flooring"><h3>Flooring</h3></a>
+          <p>Plank floors in kitchens, halls and whole houses.</p>
+          <img class="tex" src="img/tex-floor.webp" alt="" width="1200" height="160" loading="lazy" decoding="async">
+          <div class="pair">
+            <figure><img src="img/floor-hickory.webp" alt="Light hickory-look plank at a doorway" width="640" height="800" loading="lazy" decoding="async"><figcaption>Hickory look</figcaption></figure>
+            <figure><img src="img/floor-hall.webp" alt="Hallway in oak-look plank with new trim" width="640" height="800" loading="lazy" decoding="async"><figcaption>Hall and trim</figcaption></figure>
+          </div>
+        </div>
+        <div class="trade">
+          <a class="trade__go rv" href="#contact" data-quote="Siding"><h3>Siding</h3></a>
+          <p>House wrap first, then lap siding and window trim.</p>
+          <img class="tex" src="img/tex-siding.webp" alt="" width="1200" height="160" loading="lazy" decoding="async">
+          <div class="pair">
+            <figure><img src="img/siding-wrap.webp" alt="Wall wrapped and the first courses of lap siding on" width="640" height="800" loading="lazy" decoding="async"><figcaption>Wrap on</figcaption></figure>
+            <figure><img src="img/siding-done.webp" alt="The same house side finished in lap siding" width="640" height="800" loading="lazy" decoding="async"><figcaption>Siding on</figcaption></figure>
+          </div>
+        </div>
+        <div class="trade">
+          <a class="trade__go rv" href="#contact" data-quote="Painting"><h3>Painting</h3></a>
+          <p>Interior walls painted, fences stained.</p>
+          <div class="pair">
+            <figure><img src="img/paint-primed.webp" alt="Room with walls painted, ready for flooring" width="640" height="800" loading="lazy" decoding="async"><figcaption>Walls done</figcaption></figure>
+            <figure><img src="img/stain-fence.webp" alt="Cedar fence freshly stained along a gravel path" width="640" height="800" loading="lazy" decoding="async"><figcaption>Fence stained</figcaption></figure>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="jobs">
+    <div class="wrap">
+      <svg class="chalk rv" viewBox="0 0 400 12" preserveAspectRatio="none" aria-hidden="true"><circle cx="2" cy="6" r="3"/><path pathLength="1" d="M2 6H398"/><circle cx="398" cy="6" r="3"/></svg>
+      <h2 class="rv">More of Frank's jobs</h2>
+      <div class="board">
+        <figure class="rv"><img src="img/deck.webp" alt="Back deck and slider on a new house" width="640" height="800" loading="lazy" decoding="async"><figcaption>Back deck</figcaption></figure>
+        <figure class="rv"><img src="img/porch-rail.webp" alt="Covered porch with a cedar rail" width="640" height="800" loading="lazy" decoding="async"><figcaption>Porch and rail</figcaption></figure>
+        <figure class="rv" style="--i:1"><img src="img/floor-oak.webp" alt="Oak-look plank floor beside a fridge" width="640" height="800" loading="lazy" decoding="async"><figcaption>Oak look</figcaption></figure>
+        <figure class="rv"><img src="img/porch.webp" alt="Back of a house with new siding and a porch" width="640" height="800" loading="lazy" decoding="async"><figcaption>Siding and porch</figcaption></figure>
+        <figure class="rv"><img src="img/rail.webp" alt="Cedar porch railing up close" width="640" height="800" loading="lazy" decoding="async"><figcaption>Cedar rail</figcaption></figure>
+        <figure class="rv" style="--i:1"><img src="img/fence-gate.webp" alt="Cedar fence and gate" width="640" height="800" loading="lazy" decoding="async"><figcaption>Fence and gate</figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="c" id="area">
+    <div class="wrap">
+      <svg class="chalk rv" viewBox="0 0 400 12" preserveAspectRatio="none" aria-hidden="true"><circle cx="2" cy="6" r="3"/><path pathLength="1" d="M2 6H398"/><circle cx="398" cy="6" r="3"/></svg>
+      <h2 class="rv">Where Frank works</h2>
+      <div class="where">
+        <span class="chip">Vancouver, WA</span>
+        <span class="chip spot">[Other towns Frank covers]</span>
+      </div>
+      <div class="reviews spot">
+        <h3>Reviews</h3>
+        <p>[Frank's Google reviews show here]</p>
+      </div>
+      <div class="faq">
+        <details><summary>How does a quote work?</summary><p>[How Frank quotes: comes out to see it, from photos, or over the phone]</p></details>
+        <details><summary>What does Frank do?</summary><p>Flooring first. Siding and painting too, inside and out. Every photo here is his work.</p></details>
+        <details><summary>What kind of floors?</summary><p>Plank floors like the ones on this page. Ask about anything else.</p></details>
+      </div>
+    </div>
+  </section>
+
+  <section class="close" id="contact">
+    <div class="wrap">
+      <h2 class="rv">Tell Frank about the job.</h2>
+      <a class="close__num rv" href="#contact">[Phone number]</a>
+      <div class="hero__cta rv" style="--i:1">
+        <a class="btn btn--go" href="#contact" data-quote>Free quote</a>
+        <a class="btn" href="#contact">Call</a>
+        <a class="btn" href="#contact">Text</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <img src="img/logo-cream.svg" alt="Twins Construction" width="256" height="87" loading="lazy" decoding="async">
+    Frank Guzman · Vancouver, WA · <span style="white-space:nowrap">[Phone number]</span>
+    <p class="foot__facts">[Years in business] · [Hours] · [Email] · WA contractor reg. [Licence number]</p>
+  </div>
+</footer>
+
+<nav class="dock" aria-label="Quick contact">
+  <a class="btn" href="#contact">Call</a>
+  <a class="btn" href="#contact">Text</a>
+  <a class="btn btn--go" href="#contact" data-quote>Free quote</a>
+</nav>
+
+<dialog class="chat" id="chat" aria-labelledby="chatTitle">
+  <div class="chat__top"><b id="chatTitle"><img src="img/mark.svg" alt="" width="36" height="28">Free quote</b><button class="chat__x" type="button" aria-label="Close" data-close>×</button></div>
+  <div class="chat__log" id="chatLog" aria-live="polite"></div>
+  <div class="chat__foot">
+    <form class="chat__form" id="chatForm" autocomplete="on">
+      <input id="chatIn" name="answer" type="text" enterkeyhint="send" aria-label="Your answer">
+      <input class="hp" name="company" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <button class="btn btn--go" type="submit">Send</button>
+    </form>
+    <button class="btn" id="chatNow" type="button" hidden>Send it now</button>
+    <p class="chat__note">No prices here. Frank gets back to you.</p>
+  </div>
+</dialog>
+
+<script>
+(function () {
+  "use strict";
+  window.__engine = 1;
+  var root = document.documentElement;
+  var LITE = root.classList.contains("lite");
+  var RM = matchMedia("(prefers-reduced-motion: reduce)").matches;
+  var clamp = function (n) { return n < 0 ? 0 : n > 1 ? 1 : n; };
+
+  addEventListener("load", function () { requestAnimationFrame(function () { root.classList.add("ready"); }); });
+
+  var rv = [].slice.call(document.querySelectorAll(".rv"));
+  if (RM || !("IntersectionObserver" in window)) rv.forEach(function (el) { el.classList.add("in"); });
+  else {
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add("in"); io.unobserve(e.target); } });
+    }, { rootMargin: "0px 0px -12% 0px" });
+    rv.forEach(function (el) { io.observe(el); });
+  }
+
+  var bar = document.querySelector(".bar");
+  var sig = document.querySelector(".sig"), stage = sig && sig.querySelector(".sig__stage");
+  var caps = sig ? [].slice.call(sig.querySelectorAll(".sig__cap")) : [];
+  var beats = sig ? [].map.call(sig.querySelectorAll("[data-beat]"), function (el) {
+    var b = parseFloat(el.getAttribute("data-beat")) || 1;
+    if (LITE) el.style.setProperty("--d", Math.round((b % 1) * 1000) + "ms");
+    return { el: el, b: b };
+  }) : [];
+  var N = caps.length || 1, step = -1, queued = false, scrub = null;
+  function read() {
+    queued = false;
+    var max = root.scrollHeight - root.clientHeight, y = window.scrollY;
+    var live = sig && !RM, top = 0, span = 0;
+    if (live) { top = -sig.getBoundingClientRect().top; span = sig.offsetHeight - stage.offsetHeight; }
+    if (bar) bar.style.transform = "scaleX(" + (max > 0 ? clamp(y / max) : 0) + ")";
+    if (!live) return;
+    var p = span > 0 ? clamp(top / span) : 0;
+    if (scrub) { scrub(p); return; }
+    var s = top < -root.clientHeight * 0.45 ? 0 : Math.min(N, 1 + Math.floor(p * N));
+    if (s === step) return;
+    step = s; sig.setAttribute("data-step", s);
+    beats.forEach(function (o) { o.el.classList.toggle("on", Math.floor(o.b) <= s); });
+    caps.forEach(function (el, i) { el.classList.toggle("on", i + 1 === s); });
+  }
+  addEventListener("scroll", function () { if (!queued) { queued = true; requestAnimationFrame(read); } }, { passive: true });
+  addEventListener("resize", read);
+  read();
+
+  if (!LITE && !RM && sig) {
+    var cur = 0, want = 0, running = false;
+    var seg = function (p, a, b) { return clamp((p - a) / (b - a)); };
+    var paint = function () {
+      cur += (want - cur) * 0.14;
+      if (Math.abs(want - cur) < 0.0005) cur = want;
+      beats.forEach(function (o) { o.el.style.setProperty("--t", seg(cur, (o.b - 1) / N, (o.b - 0.75) / N).toFixed(4)); });
+      caps.forEach(function (el, i) {
+        var a = seg(cur, i / N, i / N + 0.08) * (i === N - 1 ? 1 : 1 - seg(cur, (i + 0.86) / N, (i + 1) / N));
+        el.style.setProperty("--t", a.toFixed(4));
+      });
+      if (cur !== want) requestAnimationFrame(paint); else running = false;
+    };
+    scrub = function (p) { want = p; if (!running) { running = true; requestAnimationFrame(paint); } };
+    read();
+  }
+})();
+</script>
+
+<script>
+(function () {
+  "use strict";
+  var CHAT = {
+    owner: "Twins Construction",
+    phone: "",
+    text: true,
+    email: "",
+    endpoint: "",
+    extra: {},
+    answers: [
+      { match: /price|cost|how much|charge|rate|estimate/i, say: "No prices here. Frank gets back to you with a number." },
+      { match: /where|area|town|city|vancouver|come to|travel/i, say: "Frank works in Vancouver, WA. Tell him your town and he will let you know." },
+      { match: /floor|plank|lvp|vinyl|laminate|hardwood|tile/i, say: "Flooring is Frank's main work. The floors on this page are his." },
+      { match: /siding|wrap|trim|exterior/i, say: "Frank does house wrap, lap siding and window trim." },
+      { match: /paint|stain|fence|deck/i, say: "Frank paints interior walls and stains fences. Ask him about anything else." },
+      { match: /photo|picture|real|your work/i, say: "Every photo on this page is from one of Frank's own jobs." }
+    ],
+    hello: "Hi, this is the quote helper for Twins Construction. A few quick questions and Frank gets back to you.",
+    steps: [
+      { key: "job",   ask: "What do you need done?", chips: ["Flooring", "Siding", "Painting", "Something else"] },
+      { key: "phone", ask: "Best number to reach you?", type: "tel", auto: "tel" },
+      { key: "town",  ask: "What town is the job in?", chips: ["Vancouver"], auto: "address-level2" },
+      { key: "when",  ask: "When are you hoping to start?", chips: ["As soon as I can", "In the next month or two", "Just pricing it"] },
+      { key: "name",  ask: "Last one. Your name?", auto: "name" }
+    ]
+  };
+
+  var dlg = document.getElementById("chat"), log = document.getElementById("chatLog"),
+      form = document.getElementById("chatForm"), input = document.getElementById("chatIn"),
+      now = document.getElementById("chatNow");
+  var LITE = document.documentElement.classList.contains("lite");
+  var THUMB = matchMedia("(hover: none) and (pointer: coarse)").matches;
+  var NICE = !CHAT.phone ? "[Phone number]" : CHAT.phone.replace(/^\+1(\d{3})(\d{3})(\d{4})$/, "($1) $2-$3");
+  var FIRST = CHAT.steps[0].key;
+  var ASK = "I have a question", BACK = "Back to my quote", MAXQ = 10;
+  var ans = {}, at = 0, done = false, opener = null, mode = "quote", asked = [], busy = false;
+
+  function say(text, who) {
+    var m = document.createElement("div");
+    m.className = "msg msg--" + (who || "bot"); m.textContent = text;
+    log.appendChild(m); log.scrollTop = log.scrollHeight; return m;
+  }
+  function clearChips() { var old = log.querySelector(".chips"); if (old) old.remove(); }
+  function chips(list) {
+    var box = document.createElement("div"); box.className = "chips";
+    list.forEach(function (label) {
+      var b = document.createElement("button"); b.type = "button"; b.className = "btn"; b.textContent = label;
+      b.addEventListener("click", function () { take(label); });
+      box.appendChild(b);
+    });
+    log.appendChild(box); log.scrollTop = log.scrollHeight;
+  }
+  function link(label, href, go) {
+    var a = document.createElement("a"); a.className = "btn" + (go ? " btn--go" : ""); a.href = href; a.textContent = label; return a;
+  }
+  function callAct(go) { if (CHAT.phone) acts([link("Call " + NICE, "tel:" + CHAT.phone, go !== false)]); }
+  function acts(list) {
+    var box = document.createElement("div"); box.className = "acts";
+    list.forEach(function (el) { box.appendChild(el); });
+    log.appendChild(box); log.scrollTop = log.scrollHeight;
+  }
+  function ask() {
+    while (at < CHAT.steps.length && ans[CHAT.steps[at].key]) at++;
+    if (at >= CHAT.steps.length) return finish();
+    var s = CHAT.steps[at];
+    say(s.ask);
+    var list = (s.chips || []).slice();
+    if (CHAT.answers.length && at === 0) list.push(ASK);
+    if (list.length) chips(list);
+    input.type = s.type || "text"; input.inputMode = s.type === "tel" ? "tel" : "text";
+    input.autocomplete = s.auto || "off"; input.value = "";
+    if (!LITE && dlg.open) input.focus();
+  }
+  function take(value) {
+    var s = CHAT.steps[at]; value = String(value).trim().slice(0, 200);
+    if (done || busy || !value) return;
+    if (mode === "ask" || (CHAT.answers.length && value === ASK)) return question(value);
+    if (!s) return;
+    if (s.type === "tel") {
+      var d = value.replace(/\D/g, ""); if (d.length === 11 && d.charAt(0) === "1") d = d.slice(1);
+      if (d.length !== 10) { say("That number looks short. Ten digits, area code first."); return; }
+      value = "(" + d.slice(0, 3) + ") " + d.slice(3, 6) + "-" + d.slice(6);
+      now.hidden = false;
+    }
+    clearChips();
+    say(value, "me"); ans[s.key] = value; at++;
+    if (s.urgent && s.urgent.test(value)) {
+      say("If it is getting worse, call now. You can still finish this too.");
+      callAct();
+    }
+    ask();
+  }
+  function plainBox() { input.type = "text"; input.inputMode = "text"; input.autocomplete = "off"; input.value = ""; if (!LITE && dlg.open) input.focus(); }
+  function question(text) {
+    clearChips(); say(text, "me"); plainBox();
+    if (text === BACK) { mode = "quote"; return ask(); }
+    if (text === ASK) { mode = "ask"; say("Ask away. I am an automated helper for " + CHAT.owner + ". I cannot give a price."); return chips([BACK]); }
+    if (asked.length >= MAXQ) {
+      say("That is as many as I can answer here. Frank can tell you the rest.");
+      callAct(); return chips([BACK]);
+    }
+    var hit = "";
+    CHAT.answers.some(function (x) { if (x.match.test(text)) { hit = x.say; return true; } return false; });
+    asked.push(text);
+    if (hit) say(hit);
+    else { say("I don't have that one. Frank can tell you."); callAct(); }
+    if (mode === "ask" && !done) chips([BACK]);
+    log.scrollTop = log.scrollHeight;
+  }
+  function summary() {
+    var lines = ["Quote request from the Twins Construction website"];
+    CHAT.steps.forEach(function (s) { if (ans[s.key]) lines.push(s.key.charAt(0).toUpperCase() + s.key.slice(1) + ": " + ans[s.key]); });
+    return lines.join("\n");
+  }
+  function handOff(lead) {
+    var text = summary(), body = encodeURIComponent(text), row = [];
+    var sms = CHAT.text && THUMB ? "sms:" + CHAT.phone + "?&body=" + body : "";
+    if (sms) row.push(link("Open the text", sms, true));
+    if (CHAT.email) row.push(link("Email it", "mailto:" + CHAT.email + "?subject=" + encodeURIComponent("Quote request") + "&body=" + body, !sms));
+    if (navigator.clipboard) {
+      var c = document.createElement("button"); c.type = "button"; c.className = "btn"; c.textContent = "Copy it";
+      c.addEventListener("click", function () { navigator.clipboard.writeText(text).then(function () { c.textContent = "Copied"; }, function () {}); });
+      row.push(c);
+    }
+    if (CHAT.phone) row.push(link("Call " + NICE, "tel:" + CHAT.phone, !sms && !CHAT.email));
+    if (sms) say(lead + " Your text is written. Press send in your messages.");
+    else { say(lead + " Here is your request:"); say(text); say(!CHAT.phone ? "Copy it and send it to Frank." : (CHAT.email ? "Email it or call " : "Call ") + "Frank and he will take it from here."); }
+    acts(row);
+    if (sms) location.href = sms;
+  }
+  function finish() {
+    if (done) return; done = true;
+    now.hidden = true; form.hidden = true; clearChips();
+    if (form.company.value) return;
+    if (!CHAT.endpoint) return handOff("Got it.");
+    var wait = say("Sending…");
+    var data = new URLSearchParams(Object.assign({}, CHAT.extra, ans));
+    fetch(CHAT.endpoint, { method: "POST", headers: { "Content-Type": "application/x-www-form-urlencoded", "Accept": "application/json" }, body: data.toString() })
+      .then(function (r) {
+        if (!r.ok) throw 0;
+        wait.textContent = "Sent. Frank will call you back.";
+        callAct(false);
+      })
+      .catch(function () { wait.textContent = "That did not go through."; handOff("No problem."); });
+  }
+  function openChat(prefill, from) {
+    opener = from || null;
+    if (!dlg.open) { if (dlg.showModal) dlg.showModal(); else dlg.setAttribute("open", ""); }
+    if (done || !log.childElementCount) {
+      log.textContent = ""; ans = {}; at = 0; done = false; mode = "quote"; form.hidden = false; now.hidden = true;
+      say(CHAT.hello);
+      if (prefill) { ans[FIRST] = prefill; say(prefill, "me"); }
+      ask();
+    } else if (prefill && (ans[FIRST] !== prefill || mode === "ask")) {
+      clearChips(); mode = "quote"; at = 0; ans[FIRST] = prefill; say(prefill, "me"); ask();
+    } else if (!LITE) input.focus();
+  }
+  document.addEventListener("click", function (e) {
+    var q = e.target.closest("[data-quote]");
+    if (q) { e.preventDefault(); openChat(q.getAttribute("data-quote"), q); return; }
+    if (e.target.closest("[data-close]") || e.target === dlg) dlg.close();
+  });
+  dlg.addEventListener("close", function () { if (opener) opener.focus(); });
+  form.addEventListener("submit", function (e) { e.preventDefault(); take(input.value); });
+  now.addEventListener("click", finish);
+  if (window.visualViewport) {
+    var fit = function () {
+      if (!dlg.open) return;
+      dlg.style.setProperty("--vvh", visualViewport.height + "px");
+      dlg.style.setProperty("--vvt", visualViewport.offsetTop + "px");
+      log.scrollTop = log.scrollHeight;
+    };
+    visualViewport.addEventListener("resize", fit); visualViewport.addEventListener("scroll", fit);
+    dlg.addEventListener("toggle", fit);
+  }
+})();
+</script>
+</body>
+</html>

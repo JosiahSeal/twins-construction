@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-86.4 -886.0 1252.8 970.9"><defs>
+  <clipPath id="wcn"><path d="M-50,-1119.0 L1130,-1119.0 L1130,0 L740.0,0 L540.0,58 L340.0,0 L-50,0 Z"/></clipPath>
+  <clipPath id="snn"><path transform="translate(0,0)" d="M62.9,-520.0 L182.9,-438.0 L230.4,-486.0 L275.4,-428.0 L322.9,-484.0 L370.4,-436.0 L487.9,-520.0 L535.4,-1019.0 L15.4,-1019.0 Z M592.1,-520.0 L712.1,-438.0 L759.6,-486.0 L804.6,-428.0 L852.1,-484.0 L899.6,-436.0 L1017.1,-520.0 L1064.6,-1019.0 L544.6,-1019.0 Z"/></clipPath>
+  <mask id="wmn" maskUnits="userSpaceOnUse" x="-100" y="-1119.0" width="1280" height="1319.0">
+    <rect x="-100" y="-1119.0" width="1280" height="1319.0" fill="#fff"/>
+    <g clip-path="url(#snn)"><polyline transform="translate(0,0)" points="27.3,400.0 275.4,-596.1 540.0,-145.6 804.6,-596.1 1052.7,400.0" fill="none" stroke="#000" stroke-width="130" stroke-linejoin="miter" stroke-miterlimit="30"/></g>
+  </mask>
+</defs>
+<g mask="url(#wmn)"><g clip-path="url(#wcn)"><polyline transform="translate(0,0)" points="27.3,400.0 275.4,-596.1 540.0,-145.6 804.6,-596.1 1052.7,400.0" fill="none" stroke="#F3EEE4" stroke-width="182" stroke-linejoin="miter" stroke-miterlimit="30"/></g></g></svg>
