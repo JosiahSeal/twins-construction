@@ -64,13 +64,14 @@ section{padding-block:var(--bleed)}
 
 .top{position:fixed;inset:0 0 auto 0;z-index:30;display:flex;align-items:center;justify-content:space-between;
   gap:1rem;padding:.5rem var(--gut);background:var(--ink);color:var(--cream);border-bottom:1px solid var(--line)}
-.top__name{display:inline-flex;align-items:center;gap:.6rem;min-height:2.75rem;text-decoration:none;font:900 1rem/1 var(--disp);letter-spacing:.01em}
-.top__name img{width:2.5rem;height:auto}
-.top__name span{display:none}
-@media (min-width:420px){.top__name span{display:inline}}
-.top__nav{display:flex;gap:.5rem;align-items:center}
+.top__name{display:inline-flex;align-items:center;flex:0 1 9.25rem;min-width:0;min-height:2.75rem;text-decoration:none}
+.top__name img{display:block;width:100%;height:auto}
+.top__nav{display:flex;flex:0 0 auto;gap:.5rem;align-items:center}
 .top__nav .btn{min-height:2.75rem;padding:.5rem .9rem;color:var(--cream);border-color:var(--line)}
 .top__nav .btn--go{color:var(--ink)}
+.top__nav .top__fb{width:2.75rem;padding:0}
+.top__fb svg{display:block;width:1.25rem;height:1.25rem}
+@media (max-width:389px){.top{gap:.6rem}.top__nav{gap:.375rem}.top__nav .btn{padding:.5rem .55rem;font-size:.9375rem}.top__nav .top__fb{padding:0}}
 .lite .top__quote{display:none}
 
 .hero{padding:0;min-height:calc(100svh - var(--dock));display:grid;grid-template-rows:auto 1fr}
@@ -257,8 +258,9 @@ footer a{display:inline-flex;align-items:center;min-height:2.75rem}
 <div class="bar" aria-hidden="true"></div>
 
 <header class="top">
-  <a class="top__name" href="#top"><img src="img/mark.svg" alt="" width="40" height="31"><span>Twins Construction</span></a>
+  <a class="top__name" href="#top"><img src="img/logo-cream.svg" alt="Twins Construction" width="480" height="135"></a>
   <nav class="top__nav" aria-label="Contact">
+    <a class="btn top__fb" href="#contact" aria-label="Twins Construction on Facebook" title="[Facebook page link]"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M13.5 22v-8.2h2.8l.4-3.2h-3.2V8.5c0-.9.3-1.6 1.6-1.6h1.7V4.1c-.3 0-1.3-.1-2.5-.1-2.5 0-4.1 1.5-4.1 4.2v2.4H7.4v3.2h2.8V22h3.3z"/></svg></a>
     <a class="btn" href="#contact">[Phone number]</a>
     <a class="btn btn--go top__quote" href="#contact" data-quote>Free quote</a>
   </nav>
