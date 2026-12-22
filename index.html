@@ -433,11 +433,13 @@ footer a{display:inline-flex;align-items:center;min-height:2.75rem}
 
   var topBar = document.querySelector(".top"), bigLogo = document.querySelector(".hero__logo");
   if (topBar) {
-    if (!bigLogo || !("IntersectionObserver" in window)) topBar.classList.add("on");
-    else new IntersectionObserver(function (entries) {
-      var e = entries[entries.length - 1];
-      topBar.classList.toggle("on", !e.isIntersecting && e.boundingClientRect.bottom <= 0);
-    }).observe(bigLogo);
+    if (!bigLogo) topBar.classList.add("on");
+    else {
+      var topCheck = function () { topBar.classList.toggle("on", bigLogo.getBoundingClientRect().bottom <= 0); };
+      addEventListener("scroll", topCheck, { passive: true });
+      addEventListener("resize", topCheck);
+      topCheck();
+    }
   }
 
   var rv = [].slice.call(document.querySelectorAll(".rv"));
